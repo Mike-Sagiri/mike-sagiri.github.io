@@ -103,7 +103,7 @@ Personally, my hobbies include billiards🎱,skiing🏂, curling🥌,skating⛸,
 
 <!-- [	TerraEDL: Uncertainty-Aware Multi-Modal Terrain Classification via Evidential Deep Learning  ](https://ieeexplore.ieee.org/abstract/document/11184124) -->
 
-[TerraEDL: Uncertainty-Aware Multi-Modal Terrain Classification via Evidential Deep Learning](http://poss.pku.edu.cn/Data/TerraEDL_final_submission.pdf)  
+[TerraEDL: Uncertainty-Aware Multi-Modal Terrain Classification via Evidential Deep Learning](https://ieeexplore.ieee.org/abstract/document/11777166)  
 
 **<u>Jianghuan Xu*</u>**, Hongze Li, Huijing Zhao
 </div>
@@ -113,7 +113,7 @@ Personally, my hobbies include billiards🎱,skiing🏂, curling🥌,skating⛸,
 <div class='paper-box-text' markdown="1">
 
 <!-- [LagMemo: Language 3D Gaussian Splatting Memory for Multi-modal Open-vocabulary Multi-goal Visual Navigation ](https://ieeexplore.ieee.org/abstract/document/11184124) -->
-LagMemo: Language 3D Gaussian Splatting Memory for Multi-modal Open-vocabulary Multi-goal Visual Navigation 
+[LagMemo: Language 3D Gaussian Splatting Memory for Multi-modal Open-vocabulary Multi-goal Visual Navigation](https://ieeexplore.ieee.org/abstract/document/11776172)
 
 Haotian Zhou\*, Xiaole Wang, He Li, **<u>Jianghuan Xu</u>**, Zhuo Qi, Jinrun Yin, Haiyu Kong, Huijing Zhao
 </div>
@@ -123,7 +123,7 @@ Haotian Zhou\*, Xiaole Wang, He Li, **<u>Jianghuan Xu</u>**, Zhuo Qi, Jinrun Yin
 <div class='paper-box-text' markdown="1">
 
 <!-- [TerraAlign: Language-Supervised Alignment of Vision and Proprioception for Multi-Grained Terrain Classification](https://ieeexplore.ieee.org/abstract/document/11184124) -->
-TerraAlign: Language-Supervised Alignment of Vision and Proprioception for Multi-Grained Terrain Classification
+[TerraAlign: Language-Supervised Alignment of Vision and Proprioception for Multi-Grained Terrain Classification](https://ieeexplore.ieee.org/abstract/document/11776432)
 
 Hongze Li\*, Tianyuan Gao, Zihang Suo, Zuohong Liu, **<u>Jianghuan Xu</u>**, Huijing Zhao
 </div>
@@ -148,6 +148,8 @@ Hongze Li\*, Rui Xie\*, Haotian Zhou, **<u>Jianghuan Xu</u>**, Jun Zhou, Wugen Z
 
 <div lang="en" markdown="1">
 
+- *2026.11* Silver Medal of The Freshmen Cup for Curling, 2026 PKU.
+- *2026.06* The First Prize of Peking University College Cup (挑战杯).
 - *2025.06* **Outstanding Graduate of Beijing City**.
 - *2025.06* Outstanding Graduate of Peking University.
 - *2024.12* **National Scholarship**
@@ -163,6 +165,8 @@ Hongze Li\*, Rui Xie\*, Haotian Zhou, **<u>Jianghuan Xu</u>**, Jun Zhou, Wugen Z
 
 <div lang="zh" markdown="1">
 
+- *2026.11* 2026北大新生杯冰壶亚军
+- *2026.06* 北京大学挑战杯一等奖
 - *2025.06* **北京市优秀毕业生**
 - *2025.06* 北京大学优秀毕业生
 - *2024.12* **国家奖学金**
@@ -178,6 +182,8 @@ Hongze Li\*, Rui Xie\*, Haotian Zhou, **<u>Jianghuan Xu</u>**, Jun Zhou, Wugen Z
 
 <div lang="ja" markdown="1">
 
+- *2026.11* 2026新生杯カーリング準優勝。
+- *2026.06* 北京大学チャレンジカップ一等賞。
 - *2025.06* **北京市優秀卒業生**。
 - *2025.06* 北京大学優秀卒業生。
 - *2024.12* **国家奨学金**。
